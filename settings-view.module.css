@@ -1,0 +1,67 @@
+/* The models and rules of the settings page: a name, then its kinds; on a narrow page the kinds go below the name. */
+.provider {
+	padding-block: var(--semantic-dimension-space-gap-medium) var(--semantic-dimension-space-gap-x-small);
+	font: var(--semantic-typography-ui-secondary);
+	color: var(--semantic-color-text-secondary);
+}
+
+.models {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.model {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--semantic-dimension-space-gap-x-small) var(--semantic-dimension-space-gap-medium);
+	padding-block: var(--semantic-dimension-space-gap-x-small);
+}
+
+.name,
+.pattern {
+	flex: 1 1 9rem;
+	min-inline-size: 0;
+	overflow-wrap: anywhere;
+}
+
+.kinds {
+	display: flex;
+	align-items: center;
+	gap: var(--semantic-dimension-space-gap-x-small);
+}
+
+.kind {
+	cursor: pointer;
+}
+
+.kind:not([data-state="on"]) {
+	opacity: 0.55;
+}
+
+/* A rule that turns a kind off, against one that says nothing of it. */
+.kind[data-state="off"]:not([data-by]) {
+	text-decoration: line-through;
+	opacity: 0.8;
+}
+
+.kind:disabled {
+	cursor: default;
+}
+
+/* Set by the person, not the table: a dot, which the button's title explains. */
+.kind[data-by="rule"]::after {
+	content: "";
+	inline-size: 5px;
+	block-size: 5px;
+	margin-inline-start: 5px;
+	border-radius: 50%;
+	background: currentcolor;
+}
+
+.add {
+	display: flex;
+	gap: var(--semantic-dimension-space-gap-small);
+	padding-block: var(--semantic-dimension-space-gap-small);
+}

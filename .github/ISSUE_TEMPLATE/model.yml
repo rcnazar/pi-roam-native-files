@@ -1,0 +1,46 @@
+name: How it went with a model
+description: A model or provider that works, doesn't, or is wrong in the table.
+labels: [model]
+body:
+  - type: markdown
+    attributes:
+      value: "Please don't attach private files. A small made-up one that shows the same thing is best."
+  - type: input
+    id: model
+    attributes:
+      label: Provider and model
+      placeholder: Google, Gemini 4 Neon
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of file
+      multiple: true
+      options: [PDF, Office, Audio, Video]
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: What happened
+      options:
+        - It worked
+        - The provider refused it
+        - The model says it can't see it
+        - The table says the model takes it, and it doesn't
+        - The table says the model doesn't take it, and it does
+    validations:
+      required: true
+  - type: textarea
+    id: words
+    attributes:
+      label: The provider's words, if it refused
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: Pi Roam 1.12.0, Native files 0.1.0
+    validations:
+      required: true

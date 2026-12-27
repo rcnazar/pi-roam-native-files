@@ -1,0 +1,24 @@
+name: A bug
+description: Something else that goes wrong.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: "Please don't attach private files. A small made-up one that shows the same thing is best."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions and system
+      placeholder: Pi Roam 1.12.0, Native files 0.1.0, macOS 27
+    validations:
+      required: true
