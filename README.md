@@ -3,8 +3,8 @@
 **Give the model the file itself.** Attach a PDF, a spreadsheet, a voice note or a clip in [Pi Roam](https://pi.dev/roam), and a model that understands it natively gets it whole: layout, charts, scans, sound and all.
 
 [![CI](https://github.com/rcnazar/pi-roam-native-files/actions/workflows/ci.yml/badge.svg)](https://github.com/rcnazar/pi-roam-native-files/actions/workflows/ci.yml)
-[![Pi Roam 1.12+](https://img.shields.io/badge/Pi%20Roam-1.12%2B-2f7ea1)](https://pi.dev/roam)
-[![License: MIT-0](https://img.shields.io/badge/license-MIT--0-2f7ea1)](LICENSE)
+[![Pi Roam 1.12+](docs/images/pi-roam.svg)](https://pi.dev/roam)
+[![License: MIT-0](docs/images/license.svg)](LICENSE)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rcnazar/pi-roam-native-files/main/docs/images/compare-dark.png">
